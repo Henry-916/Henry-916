@@ -88,7 +88,7 @@
 
 ## 古法编程
 
-> 学 C++ 阶段纯手工逐行手搓、零 AI 含量的早期桌面实战纪念。
+> 学 C++ 阶段纯手工逐行手搓、 AI 前时代的早期桌面实战纪念。
 
 - **[TeachingManager](https://github.com/Henry-916/TeachingManager)**：多角色教务与选课管理系统，支持学生、教师、管理员分级权限与 SQL 执行。  
   `C++` `Qt` `MySQL`
