@@ -1,8 +1,8 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img src="./assets/header-dark.svg" width="100%" alt="Henry916 Editorial Header" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg?v=2" />
+    <img src="./assets/header-dark.svg?v=2" width="100%" alt="Henry916 Editorial Header" />
   </picture>
 </p>
 
