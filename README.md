@@ -2,17 +2,17 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-    <img src="./assets/header-dark.svg" width="100%" alt="Henry916 Header" />
+    <img src="./assets/header-dark.svg" width="100%" alt="Henry916 Editorial Header" />
   </picture>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/HZAU-Computer%20Science-18181b?style=flat-square&labelColor=27272a" alt="HZAU Computer Science" />
-  <img src="https://img.shields.io/badge/location-Wuhan-18181b?style=flat-square&labelColor=27272a" alt="Wuhan" />
-  <a href="mailto:2470184625@qq.com"><img src="https://img.shields.io/badge/email-2470184625%40qq.com-18181b?style=flat-square&labelColor=27272a" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/HZAU-Computer%20Science-1a1816?style=flat-square&labelColor=292522" alt="HZAU Computer Science" />
+  <img src="https://img.shields.io/badge/location-Wuhan-1a1816?style=flat-square&labelColor=292522" alt="Wuhan" />
+  <a href="mailto:2470184625@qq.com"><img src="https://img.shields.io/badge/email-2470184625%40qq.com-1a1816?style=flat-square&labelColor=292522" alt="Email" /></a>
 </p>
 
-## Featured Projects
+## 开源作品
 
 <table>
 <tr>
@@ -24,9 +24,9 @@
 ### [T3-like UsageBoard](https://github.com/Henry-916/T3-like-UsageBoard)
 
 <p>
-  <a href="https://github.com/Henry-916/T3-like-UsageBoard/releases/latest"><img src="https://img.shields.io/github/v/release/Henry-916/T3-like-UsageBoard?style=flat-square&color=18181b&labelColor=27272a" alt="Latest Release" /></a>
-  <img src="https://img.shields.io/badge/platform-Windows%20x64-18181b?style=flat-square&labelColor=27272a" alt="Windows x64" />
-  <img src="https://img.shields.io/badge/license-MIT-18181b?style=flat-square&labelColor=27272a" alt="MIT License" />
+  <a href="https://github.com/Henry-916/T3-like-UsageBoard/releases/latest"><img src="https://img.shields.io/github/v/release/Henry-916/T3-like-UsageBoard?style=flat-square&color=1a1816&labelColor=292522" alt="Latest Release" /></a>
+  <img src="https://img.shields.io/badge/platform-Windows%20x64-1a1816?style=flat-square&labelColor=292522" alt="Windows x64" />
+  <img src="https://img.shields.io/badge/license-MIT-1a1816?style=flat-square&labelColor=292522" alt="MIT License" />
 </p>
 
 独立的 Windows 桌面 AI 用量与多账号实时额度看板，支持 Codex、Claude Code、OpenCode 与 Antigravity。
@@ -50,9 +50,9 @@
 ### [Bilib](https://github.com/Henry-916/bilib)
 
 <p>
-  <img src="https://img.shields.io/badge/platform-Chrome%20MV3-18181b?style=flat-square&labelColor=27272a" alt="Chrome MV3" />
-  <img src="https://img.shields.io/badge/sites-Bilibili%20%C2%B7%20YouTube-18181b?style=flat-square&labelColor=27272a" alt="Bilibili and YouTube" />
-  <img src="https://img.shields.io/badge/api-OpenAI%20BYOK-18181b?style=flat-square&labelColor=27272a" alt="OpenAI BYOK" />
+  <img src="https://img.shields.io/badge/platform-Chrome%20MV3-1a1816?style=flat-square&labelColor=292522" alt="Chrome MV3" />
+  <img src="https://img.shields.io/badge/sites-Bilibili%20%C2%B7%20YouTube-1a1816?style=flat-square&labelColor=292522" alt="Bilibili and YouTube" />
+  <img src="https://img.shields.io/badge/api-OpenAI%20BYOK-1a1816?style=flat-square&labelColor=292522" alt="OpenAI BYOK" />
 </p>
 
 面向 Bilibili 与 YouTube 的 Chrome MV3 视频 AI 助手，提供字幕提取、章节拆解与时间轴问答。
@@ -76,9 +76,9 @@
 ### [DeskCal](https://github.com/Henry-916/DeskCal)
 
 <p>
-  <a href="https://github.com/Henry-916/DeskCal/releases/latest"><img src="https://img.shields.io/github/v/release/Henry-916/DeskCal?style=flat-square&color=18181b&labelColor=27272a" alt="Latest Release" /></a>
-  <img src="https://img.shields.io/badge/platform-Windows-18181b?style=flat-square&labelColor=27272a" alt="Windows" />
-  <img src="https://img.shields.io/badge/license-MIT-18181b?style=flat-square&labelColor=27272a" alt="MIT License" />
+  <a href="https://github.com/Henry-916/DeskCal/releases/latest"><img src="https://img.shields.io/github/v/release/Henry-916/DeskCal?style=flat-square&color=1a1816&labelColor=292522" alt="Latest Release" /></a>
+  <img src="https://img.shields.io/badge/platform-Windows-1a1816?style=flat-square&labelColor=292522" alt="Windows" />
+  <img src="https://img.shields.io/badge/license-MIT-1a1816?style=flat-square&labelColor=292522" alt="MIT License" />
 </p>
 
 本地优先的 Windows 桌面日历，常驻桌面管理日程，专注离线可用与系统级可靠提醒。
@@ -101,19 +101,19 @@
 - **[NezhaMusic](https://github.com/Henry-916/NezhaMusic)**：第一个 C++ 桌面应用实战项目，用 Qt 手搓的本地音乐播放器。  
   `C++` `Qt`
 
-## Stack
+## 技术栈
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=e4e4e7" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=e4e4e7" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=e4e4e7" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C%2B%2B-18181b?style=flat-square&logo=cplusplus&logoColor=e4e4e7" alt="C++" />
-  <img src="https://img.shields.io/badge/Qt-18181b?style=flat-square&logo=qt&logoColor=e4e4e7" alt="Qt" />
-  <img src="https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=e4e4e7" alt="React" />
-  <img src="https://img.shields.io/badge/Electron-18181b?style=flat-square&logo=electron&logoColor=e4e4e7" alt="Electron" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-18181b?style=flat-square&logo=tailwindcss&logoColor=e4e4e7" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Vite-18181b?style=flat-square&logo=vite&logoColor=e4e4e7" alt="Vite" />
-  <img src="https://img.shields.io/badge/MySQL-18181b?style=flat-square&logo=mysql&logoColor=e4e4e7" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQLite-18181b?style=flat-square&logo=sqlite&logoColor=e4e4e7" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Git-18181b?style=flat-square&logo=git&logoColor=e4e4e7" alt="Git" />
+  <img src="https://img.shields.io/badge/TypeScript-1a1816?style=flat-square&logo=typescript&logoColor=ebe5db" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-1a1816?style=flat-square&logo=python&logoColor=ebe5db" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-1a1816?style=flat-square&logo=javascript&logoColor=ebe5db" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/C%2B%2B-1a1816?style=flat-square&logo=cplusplus&logoColor=ebe5db" alt="C++" />
+  <img src="https://img.shields.io/badge/Qt-1a1816?style=flat-square&logo=qt&logoColor=ebe5db" alt="Qt" />
+  <img src="https://img.shields.io/badge/React-1a1816?style=flat-square&logo=react&logoColor=ebe5db" alt="React" />
+  <img src="https://img.shields.io/badge/Electron-1a1816?style=flat-square&logo=electron&logoColor=ebe5db" alt="Electron" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-1a1816?style=flat-square&logo=tailwindcss&logoColor=ebe5db" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Vite-1a1816?style=flat-square&logo=vite&logoColor=ebe5db" alt="Vite" />
+  <img src="https://img.shields.io/badge/MySQL-1a1816?style=flat-square&logo=mysql&logoColor=ebe5db" alt="MySQL" />
+  <img src="https://img.shields.io/badge/SQLite-1a1816?style=flat-square&logo=sqlite&logoColor=ebe5db" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Git-1a1816?style=flat-square&logo=git&logoColor=ebe5db" alt="Git" />
 </p>

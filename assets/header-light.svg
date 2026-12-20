@@ -1,48 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148" role="img" aria-label="Henry916 Header">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="212" viewBox="0 0 900 212" role="img" aria-label="Henry916 Editorial Header">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#ffffff" />
-      <stop offset="60%" stop-color="#fafafa" />
-      <stop offset="100%" stop-color="#f4f4f5" />
+    <linearGradient id="paperLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf7f0" />
+      <stop offset="65%" stop-color="#f5f0e6" />
+      <stop offset="100%" stop-color="#efe8db" />
     </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#18181b" stroke-opacity="0.045" stroke-width="1" />
-    </pattern>
-    <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#18181b" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#18181b" stop-opacity="0" />
-    </linearGradient>
-    <clipPath id="clip">
-      <rect width="900" height="148" rx="10" />
+    <radialGradient id="warmGlowL" cx="76%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#d97757" stop-opacity="0.10" />
+      <stop offset="55%" stop-color="#e2b34c" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#faf7f0" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="cardClipL">
+      <rect width="900" height="212" rx="10" />
     </clipPath>
   </defs>
 
-  <g clip-path="url(#clip)">
-    <rect width="900" height="148" fill="url(#bg)" />
-    <rect width="900" height="148" fill="url(#grid)" />
+  <g clip-path="url(#cardClipL)">
+    <rect width="900" height="212" fill="url(#paperLight)" />
+    <rect width="900" height="212" fill="url(#warmGlowL)" />
 
-    <g opacity="0.9">
-      <rect x="654" y="34" width="206" height="80" rx="8" fill="#ffffff" stroke="#e4e4e7" stroke-width="1" />
-      <circle cx="670" cy="48" r="2.5" fill="#a1a1aa" />
-      <circle cx="680" cy="48" r="2.5" fill="#d4d4d8" />
-      <circle cx="690" cy="48" r="2.5" fill="#e4e4e7" />
-      <text x="844" y="51" text-anchor="end" fill="#71717a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">WUHAN / UTC+8</text>
+    <line x1="34" y1="22" x2="866" y2="22" stroke="#d5ccbe" stroke-width="1" />
+    <text x="34" y="42" fill="#7c7468" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="2.2">ISSUE 2026 · HZAU / WUHAN</text>
 
-      <rect x="668" y="64" width="178" height="7" rx="3.5" fill="#e4e4e7" />
-      <rect x="668" y="64" width="122" height="7" rx="3.5" fill="#18181b" />
-      <rect x="802" y="61" width="2" height="13" rx="1" fill="#71717a" />
+    <g transform="translate(652, 34)">
+      <polygon points="4,0 8,4 4,8 0,4" fill="#c85a3a" />
+      <polygon points="18,0 22,4 18,8 14,4" fill="#d9a126" />
+      <polygon points="32,0 36,4 32,8 28,4" fill="#3f7d58" />
+    </g>
+    <text x="866" y="42" text-anchor="end" fill="#7c7468" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.6">DESKTOP · EXT · AI TOOLS</text>
+    <line x1="34" y1="53" x2="866" y2="53" stroke="#ded6c9" stroke-width="1" />
 
-      <rect x="668" y="80" width="178" height="7" rx="3.5" fill="#e4e4e7" />
-      <rect x="668" y="80" width="84" height="7" rx="3.5" fill="#71717a" />
+    <path d="M 332 132 Q 408 122 486 128 Q 496 129 492 140 Q 410 144 330 141 Z" fill="#f2c94c" opacity="0.48" />
 
-      <text x="668" y="103" fill="#71717a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">desktop · ext · ai tools</text>
+    <text x="32" y="136" fill="#1a1815" font-family="'Bodoni Moda', 'Didot', 'Playfair Display', Georgia, 'Times New Roman', serif" font-size="84" font-weight="700" letter-spacing="-2">Henry</text>
+    <text x="328" y="136" fill="none" stroke="#c85a3a" stroke-width="2" font-family="'Bodoni Moda', 'Didot', 'Playfair Display', Georgia, 'Times New Roman', serif" font-size="86" font-weight="700" font-style="italic" letter-spacing="-1">916</text>
+
+    <line x1="518" y1="74" x2="492" y2="146" stroke="#c85a3a" stroke-width="1.5" opacity="0.7" />
+
+    <text x="538" y="102" fill="#231f1b" font-family="'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', Georgia, serif" font-size="18" font-weight="600" letter-spacing="0.6">写点趁手的工具，</text>
+    <path d="M 604 128 Q 650 124 696 127 Q 699 131 694 134 Q 648 136 602 133 Z" fill="#f2c94c" opacity="0.55" />
+    <text x="538" y="131" fill="#231f1b" font-family="'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', Georgia, serif" font-size="18" font-weight="600" letter-spacing="0.6">顺便纪念古法编程。</text>
+
+    <g transform="translate(806, 78)">
+      <rect x="0" y="0" width="58" height="58" rx="4" fill="none" stroke="#c85a3a" stroke-width="1.6" />
+      <rect x="4" y="4" width="50" height="50" rx="2" fill="#c85a3a" fill-opacity="0.08" stroke="#c85a3a" stroke-width="0.6" stroke-opacity="0.55" />
+      <text x="29" y="26" text-anchor="middle" fill="#b84a2a" font-family="'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif" font-size="15" font-weight="700" letter-spacing="2">玖壹</text>
+      <text x="29" y="46" text-anchor="middle" fill="#b84a2a" font-family="'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', serif" font-size="15" font-weight="700" letter-spacing="2">陆造</text>
     </g>
 
-    <text x="36" y="42" fill="#71717a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="2">HZAU · COMPUTER SCIENCE</text>
-    <text x="36" y="84" fill="#18181b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5">Henry916</text>
-    <rect x="36" y="96" width="140" height="1" fill="url(#rule)" />
-    <text x="36" y="118" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">围绕日常开发与效率场景，折腾桌面工具、浏览器扩展与 AI 实用工具。</text>
+    <line x1="34" y1="166" x2="866" y2="166" stroke="#ded6c9" stroke-width="1" />
+    <text x="34" y="189" fill="#5e574d" font-family="'Source Han Serif SC', 'Noto Serif SC', 'Songti SC', Georgia, serif" font-size="13" letter-spacing="0.4">华中农业大学 · 计算机科学与技术 — 桌面应用、浏览器扩展与 AI 工作流工具</text>
+    <text x="866" y="189" text-anchor="end" fill="#8f877b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">github.com/Henry-916</text>
   </g>
 
-  <rect x="0.5" y="0.5" width="899" height="147" rx="10" fill="none" stroke="#e4e4e7" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="899" height="211" rx="10" fill="none" stroke="#d5ccbe" stroke-width="1" />
 </svg>
