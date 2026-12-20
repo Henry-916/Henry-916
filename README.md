@@ -1,8 +1,8 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-v2-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-v2-light.svg" />
-    <img src="./assets/masthead-v2-dark.svg" width="100%" alt="Henry916" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-v3-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-v3-light.svg" />
+    <img src="./assets/masthead-v3-dark.svg" width="100%" alt="Henry916" />
   </picture>
 </p>
 
