@@ -6,12 +6,6 @@
   </picture>
 </p>
 
-<p>
-  <img src="https://img.shields.io/badge/HZAU-Computer%20Science-1a1816?style=flat-square&labelColor=292522" alt="HZAU Computer Science" />
-  <img src="https://img.shields.io/badge/location-Wuhan-1a1816?style=flat-square&labelColor=292522" alt="Wuhan" />
-  <a href="mailto:2470184625@qq.com"><img src="https://img.shields.io/badge/email-2470184625%40qq.com-1a1816?style=flat-square&labelColor=292522" alt="Email" /></a>
-</p>
-
 ## 开源作品
 
 <table>
@@ -92,7 +86,7 @@
 </tr>
 </table>
 
-## 古法编程 · Hand-Crafted in C++
+## 古法编程
 
 > 学 C++ 阶段纯手工逐行手搓、零 AI 含量的早期桌面实战纪念。
 
