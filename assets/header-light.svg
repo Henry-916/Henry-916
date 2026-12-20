@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="148" viewBox="0 0 900 148" role="img" aria-label="Henry916 Header">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="60%" stop-color="#fafafa" />
+      <stop offset="100%" stop-color="#f4f4f5" />
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#18181b" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+    <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#18181b" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#18181b" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="900" height="148" rx="10" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="900" height="148" fill="url(#bg)" />
+    <rect width="900" height="148" fill="url(#grid)" />
+
+    <g opacity="0.9">
+      <rect x="654" y="34" width="206" height="80" rx="8" fill="#ffffff" stroke="#e4e4e7" stroke-width="1" />
+      <circle cx="670" cy="48" r="2.5" fill="#a1a1aa" />
+      <circle cx="680" cy="48" r="2.5" fill="#d4d4d8" />
+      <circle cx="690" cy="48" r="2.5" fill="#e4e4e7" />
+      <text x="844" y="51" text-anchor="end" fill="#71717a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">WUHAN / UTC+8</text>
+
+      <rect x="668" y="64" width="178" height="7" rx="3.5" fill="#e4e4e7" />
+      <rect x="668" y="64" width="122" height="7" rx="3.5" fill="#18181b" />
+      <rect x="802" y="61" width="2" height="13" rx="1" fill="#71717a" />
+
+      <rect x="668" y="80" width="178" height="7" rx="3.5" fill="#e4e4e7" />
+      <rect x="668" y="80" width="84" height="7" rx="3.5" fill="#71717a" />
+
+      <text x="668" y="103" fill="#71717a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">desktop · ext · ai tools</text>
+    </g>
+
+    <text x="36" y="42" fill="#71717a" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="500" letter-spacing="2">HZAU · COMPUTER SCIENCE</text>
+    <text x="36" y="84" fill="#18181b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5">Henry916</text>
+    <rect x="36" y="96" width="140" height="1" fill="url(#rule)" />
+    <text x="36" y="118" fill="#52525b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">围绕日常开发与效率场景，折腾桌面工具、浏览器扩展与 AI 实用工具。</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="147" rx="10" fill="none" stroke="#e4e4e7" stroke-width="1" />
+</svg>
