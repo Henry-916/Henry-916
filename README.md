@@ -1,137 +1,79 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img src="./assets/banner-dark.svg" width="100%" alt="Henry916 banner" />
-  </picture>
-</div>
+# Henry916
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=34D399&center=true&vCenter=true&width=640&lines=CS+Undergrad+%40+HZAU+%C2%B7+Wuhan;Building+desktop+tools%2C+browser+extensions+%26+AI+utilities;Started+with+hand-crafted+C%2B%2B%2FQt+%E2%80%94+now+shipping+practical+tools" alt="Typing SVG" />
-</p>
+计算机专业在读，围绕日常开发与效率场景折腾桌面工具、浏览器扩展和 AI 工作流小工具。
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HZAU-Computer%20Science-16423c?style=flat-square&logo=academia&logoColor=6ee7b7" alt="HZAU CS" />
-  <img src="https://img.shields.io/badge/Wuhan-China-16423c?style=flat-square&logo=googlemaps&logoColor=6ee7b7" alt="Wuhan" />
-  <a href="mailto:2470184625@qq.com">
-    <img src="https://img.shields.io/badge/Email-2470184625%40qq.com-16423c?style=flat-square&logo=maildotru&logoColor=6ee7b7" alt="Email" />
-  </a>
-</p>
+华中农业大学 · 计算机科学与技术 · 武汉
 
-### About Me
+<sub>CS undergrad @ Huazhong Agricultural University in Wuhan. Building desktop tools, browser extensions, and AI utilities.</sub>
 
-- 华中农业大学计算机在读，围绕日常开发与效率场景折腾桌面应用、浏览器扩展与 AI 工具。
-- 从 C++ / Qt「古法编程」入坑，现在习惯用各种趁手的新工具把想法快速变成能跑的产品。
+## 开源作品
 
-### Featured Projects
+<table>
+<tr>
+<td colspan="2" valign="top">
 
-<table width="100%">
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <br />
-      <a href="https://github.com/Henry-916/T3-like-UsageBoard">
-        <img src="https://raw.githubusercontent.com/Henry-916/T3-like-UsageBoard/main/resources/logo.svg" width="60" height="60" alt="T3-like UsageBoard" />
-      </a>
-      <br /><br />
-      <a href="https://github.com/Henry-916/T3-like-UsageBoard"><strong>T3-like UsageBoard</strong></a>
-      <br />
-      <sub>Windows 桌面 AI 多账号实时额度看板，支持 Codex、Claude Code、OpenCode、Antigravity 与扩展插件。</sub>
-      <br /><br />
-      <code>Electron</code> <code>React</code> <code>TypeScript</code>
-      <br /><br />
-    </td>
-    <td width="33%" align="center" valign="top">
-      <br />
-      <a href="https://github.com/Henry-916/bilib">
-        <img src="https://raw.githubusercontent.com/Henry-916/bilib/main/src/public/icon/128.png" width="60" height="60" alt="Bilib" />
-      </a>
-      <br /><br />
-      <a href="https://github.com/Henry-916/bilib"><strong>Bilib</strong></a>
-      <br />
-      <sub>支持 Bilibili 与 YouTube 的 Chrome MV3 视频 AI 助手，提供字幕提取、章节拆解与时间轴问答。</sub>
-      <br /><br />
-      <code>Chrome MV3</code> <code>WXT</code> <code>React</code>
-      <br /><br />
-    </td>
-    <td width="33%" align="center" valign="top">
-      <br />
-      <a href="https://github.com/Henry-916/DeskCal">
-        <img src="https://raw.githubusercontent.com/Henry-916/DeskCal/main/assets/deskcal-icon.png" width="60" height="60" alt="DeskCal" />
-      </a>
-      <br /><br />
-      <a href="https://github.com/Henry-916/DeskCal"><strong>DeskCal</strong></a>
-      <br />
-      <sub>本地优先的 Windows 桌面日历，集成中国农历节气、法定休班标识、周月双视图与可靠系统提醒。</sub>
-      <br /><br />
-      <code>Electron</code> <code>JavaScript</code> <code>Windows</code>
-      <br /><br />
-    </td>
-  </tr>
+<img src="https://raw.githubusercontent.com/Henry-916/T3-like-UsageBoard/main/resources/logo.svg" width="44" height="44" alt="T3-like UsageBoard Logo" />
+
+### [T3-like UsageBoard](https://github.com/Henry-916/T3-like-UsageBoard)
+
+独立的 Windows 桌面 AI 用量与多账号实时额度看板，支持 Codex、Claude Code、OpenCode 与 Antigravity。
+
+- **托盘常驻与多账号切号**：左键托盘弹出紧凑实时额度小面板，支持多账号加密快照安全切号、匀速消耗刻度与重置倒计时
+- **签名插件与渠道计价**：通过 Ed25519 独立签名规则库按需安装第三方余额/代金券插件（DeepSeek、阿里云等），支持 USD / CNY 与峰谷单价
+
+[使用文档](https://github.com/Henry-916/T3-like-UsageBoard#readme) · [下载版本](https://github.com/Henry-916/T3-like-UsageBoard/releases/latest)  
+`Electron` `React` `TypeScript` `Tailwind CSS` `Windows`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/Henry-916/bilib/main/src/public/icon/128.png" width="44" height="44" alt="Bilib Logo" />
+
+### [Bilib](https://github.com/Henry-916/bilib)
+
+面向 Bilibili 与 YouTube 的 Chrome MV3 视频 AI 助手，提供字幕提取、章节拆解与时间轴问答。
+
+- **多源字幕获取**：内置 B 站与 YouTube 字幕提取，支持自定义站点 `<track>` 与网络嗅探回退
+- **BYOK 协议兼容**：兼容任意 OpenAI `chat/completions` 接口（OpenAI、DeepSeek、自建网关等）
+
+[使用文档](https://github.com/Henry-916/bilib#readme) · [源码目录](https://github.com/Henry-916/bilib/tree/main/src)  
+`Chrome MV3` `WXT` `React` `TypeScript`
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/Henry-916/DeskCal/main/assets/deskcal-icon.png" width="44" height="44" alt="DeskCal Logo" />
+
+### [DeskCal](https://github.com/Henry-916/DeskCal)
+
+本地优先的 Windows 桌面日历，常驻桌面管理日程，专注离线可用与系统级可靠提醒。
+
+- **完整中国日历**：内置农历闰月、传统节日、二十四节气与法定调休「休」「班」角标，全部离线可用
+- **周月视图与补提醒**：支持周/月双视图拖拽改期与撤销、重复日程，以及休眠唤醒后补发错过提醒
+
+[使用文档](https://github.com/Henry-916/DeskCal#readme) · [下载版本](https://github.com/Henry-916/DeskCal/releases/latest)  
+`Electron` `JavaScript` `Windows` `MIT`
+
+</td>
+</tr>
 </table>
 
-### 古法编程 · Hand-Crafted in C++
+## 古法编程
 
-> 纯手工逐行手搓、零 AI 含量的早期 C++ / Qt 实战纪念。
+> 以下为学 C++ 阶段纯手工逐行手搓、零 AI 含量的早期桌面实战纪念。
 
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="left" width="24%">Project</th>
-      <th align="left" width="54%">What it does</th>
-      <th align="left" width="22%">Stack</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td><a href="https://github.com/Henry-916/TeachingManager"><strong>TeachingManager</strong></a></td>
-      <td>支持学生、教师、管理员多角色权限的教务与选课管理系统</td>
-      <td><code>C++</code> <code>Qt</code> <code>MySQL</code></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/Henry-916/NezhaMusic"><strong>NezhaMusic</strong></a></td>
-      <td>第一个 C++ 桌面实战项目，用 Qt 手搓的本地音乐播放器</td>
-      <td><code>C++</code> <code>Qt</code></td>
-    </tr>
-  </tbody>
-</table>
+- **[TeachingManager](https://github.com/Henry-916/TeachingManager)**：多角色教务与选课管理系统，支持学生、教师、管理员分级权限与 SQL 执行。  
+  `C++` `Qt` `MySQL`
+- **[NezhaMusic](https://github.com/Henry-916/NezhaMusic)**：第一个 C++ 桌面应用实战项目，用 Qt 手搓的本地音乐播放器。  
+  `C++` `Qt`
 
-### Toolbox
+## 技术栈
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp%2Cqt%2Cmysql%2Cpy%2Cts%2Creact%2Celectron%2Ctailwind%2Cvite%2Cgit&perline=10&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=cpp%2Cqt%2Cmysql%2Cpy%2Cts%2Creact%2Celectron%2Ctailwind%2Cvite%2Cgit&perline=10&theme=light" />
-    <img src="https://skillicons.dev/icons?i=cpp%2Cqt%2Cmysql%2Cpy%2Cts%2Creact%2Celectron%2Ctailwind%2Cvite%2Cgit&perline=10&theme=dark" alt="Toolbox" />
-  </picture>
-</p>
+- **常用栈**：TypeScript · Python · JavaScript · React · Electron · Tailwind CSS · Vite · Git
+- **基础与桌面**：C++ · Qt · MySQL · SQLite · Chrome MV3（WXT）
 
-### GitHub Metrics
+## 联系
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Henry-916/Henry-916/output/cards/dark/0-profile-details.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Henry-916/Henry-916/output/cards/light/0-profile-details.svg" />
-    <img src="https://raw.githubusercontent.com/Henry-916/Henry-916/output/cards/dark/0-profile-details.svg" width="100%" alt="Profile Details" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Henry-916/Henry-916/output/cards/dark/2-most-commit-language.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Henry-916/Henry-916/output/cards/light/2-most-commit-language.svg" />
-    <img src="https://raw.githubusercontent.com/Henry-916/Henry-916/output/cards/dark/2-most-commit-language.svg" width="49%" alt="Most Commit Language" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Henry-916/Henry-916/output/cards/dark/4-productive-time.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Henry-916/Henry-916/output/cards/light/4-productive-time.svg" />
-    <img src="https://raw.githubusercontent.com/Henry-916/Henry-916/output/cards/dark/4-productive-time.svg" width="49%" alt="Productive Time" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Henry-916/Henry-916/output/snake/dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Henry-916/Henry-916/output/snake/light.svg" />
-    <img src="https://raw.githubusercontent.com/Henry-916/Henry-916/output/snake/dark.svg" width="100%" alt="GitHub Contribution Snake" />
-  </picture>
-</p>
+[2470184625@qq.com](mailto:2470184625@qq.com)
